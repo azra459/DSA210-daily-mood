@@ -27,7 +27,6 @@ Each row represents one day and includes behavioral, academic, and environmental
 ---
 
 
----
 
 ## Hypotheses Tested
 
