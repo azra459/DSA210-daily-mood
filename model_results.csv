@@ -1,0 +1,4 @@
+model,best_cv_f1_macro,cv_mean_acc,cv_std_acc,test_acc,test_f1_macro
+Decision Tree,0.506,0.375,0.079,0.625,0.622
+kNN,0.485,0.5,0.209,0.5,0.5
+Random Forest,0.468,0.4,0.122,0.5,0.511
